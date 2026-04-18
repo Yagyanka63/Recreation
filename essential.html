@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SaathRide Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<header class="navbar">
+
+<div class="logo"><a href="index.html">🚗 SaathRide</a></div>
+
+<nav>
+<a href="dashboard.html">Dashboard</a>
+<a href="find.html">Find Ride</a>
+<a href="post.html">Post Ride</a>
+<a href="quick.html">Quick Match</a>
+</nav>
+
+<div class="user">
+👤 <span id="username">User</span>
+<span class="verified">Verified</span>
+<button id="logoutBtn" class="logout-btn">Logout</button>
+</div>
+</header>
+<section class="essentials">
+
+<h2>Nearby Essentials</h2>
+<p class="sub">Find what you need, right when you need it.</p>
+
+<div class="filters">
+<button class="active" onclick="filterItems('stationary')">📚 Stationary</button>
+<button onclick="filterItems('hospital')">🏥 Hospitals</button>
+<button onclick="filterItems('pharmacy')">💊 Pharmacies</button>
+<button onclick="filterItems('mobile')">📱 Mobile Stores</button>
+</div>
+
+<div id="placesContainer" class="places-container"></div>
+
+</section>
+
+<script src="nearby.js"></script>
+<script type="module" src="session.js"></script>

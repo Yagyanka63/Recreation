@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SaathRide - Quick Match</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo"><a href="index.html">🚗 SaathRide</a></div>
+
+<nav>
+<a href="dashboard.html">Dashboard</a>
+<a href="find.html">Find Ride</a>
+<a href="post.html">Post Ride</a>
+<a href="quick.html">Quick Match</a>
+</nav>
+
+<div class="user">
+👤 <span id="username">User</span>
+<span class="verified">Verified</span>
+<button id="logoutBtn" class="logout-btn">Logout</button>
+</div>
+
+</header>
+<div class="container">
+
+<h2>⚡ Quick Match</h2>
+<p>SaathRide algorithm finds the best ride for you instantly.</p>
+
+<h3>Best Match</h3>
+<div id="bestMatch"></div>
+
+<h3>Other Available Rides</h3>
+<div id="otherMatches"></div>
+
+</div>
+
+<script type="module" src="ride.js"></script>
+<script type="module" src="session.js"></script>
+</body>
+</html>

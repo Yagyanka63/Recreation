@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SaathRide Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+
+<div class="logo"><a href="index.html">🚗 SaathRide</a></div>
+
+<nav>
+<a href="dashboard.html">Dashboard</a>
+<a href="find.html">Find Ride</a>
+<a href="post.html">Post Ride</a>
+<a href="quick.html">Quick Match</a>
+</nav>
+
+<div class="user">
+👤 <span id="username">User</span>
+<span class="verified">Verified</span>
+<button id="logoutBtn" class="logout-btn">Logout</button>
+</div>
+</header>
+<div class="container">
+
+  <h1>⚡ EV Shuttle Service</h1>
+  <p class="subtitle">Eco-friendly campus transit. Zero emissions. 100% Free.</p>
+
+  <!-- GRID LAYOUT -->
+  <div class="ev-layout">
+
+    <!-- LEFT ROUTES -->
+    <div class="ev-side">
+
+      <div class="ev-card">
+        <div class="ev-header">
+          <h3>Green Line (Academic Core)</h3>
+          <span class="free">FREE</span>
+        </div>
+
+        <p><b>👥 Riders:</b> 120+</p>
+        <p><b>⏰ Hours:</b> 08:00 AM - 06:00 PM</p>
+        <p><b>⏱ Frequency:</b> Every 10 mins</p>
+
+        <div class="stops">
+          <span>BH1 Hostel</span>
+          <span>MBH Hostel</span>
+          <span>MGH Hostel</span>
+          <span>Dispensary</span>
+          <span>Parking</span>
+          <span>Sports Ground</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CENTER MAP -->
+    <div class="ev-map">
+      <h3>📍 Campus Map</h3>
+      <img src="map.png" alt="Campus Map">
+    </div>
+
+    <!-- RIGHT ROUTES -->
+    <div class="ev-side">
+
+      <div class="ev-card">
+        <div class="ev-header">
+          <h3>Blue Line (Hostel Route)</h3>
+          <span class="free">FREE</span>
+        </div>
+
+        <p><b>👥 Riders:</b> 95+</p>
+        <p><b>⏰ Hours:</b> 07:00 AM - 09:00 PM</p>
+        <p><b>⏱ Frequency:</b> Every 15 mins</p>
+
+        <div class="stops">
+          <span>Parking Area</span>
+          <span>Guest House</span>
+          <span>Lawn Tennis Ground</span>
+          <span>Lecture Threater</span>
+          <span>Yadav Canteen</span>
+          <span>MBH Ground</span>
+          <span>Sports Complex</span>
+          <span>Snackers</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<div class="ev-map">
+
+  <h3>📍 Campus Map</h3>
+  <img src="map.png" alt="Campus Map">
+
+
+  <div class="live-box">
+    <h4>🟢 Live EV Tracking</h4>
+    <p>Real-time shuttle tracking will be available soon.</p>
+    <span class="coming">🚧 Coming Soon</span>
+  </div>
+<script type="module" src="session.js"></script>
+</div>
+</body>

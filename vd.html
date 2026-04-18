@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SaathRide - Auto Drivers</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+
+<div class="logo"><a href="index.html">🚗 SaathRide</a></div>
+
+<nav>
+<a href="dashboard.html">Dashboard</a>
+<a href="find.html">Find Ride</a>
+<a href="post.html">Post Ride</a>
+<a href="quick.html">Quick Match</a>
+</nav>
+
+<div class="user">
+👤 <span id="username">User</span>
+<button id="logoutBtn">Logout</button>
+</div>
+
+</header>
+
+<div class="container">
+
+  <h1>Verified Auto Drivers</h1>
+  <p class="subtitle">
+    Trusted campus drivers with fixed student fares. No haggling — split the cost when sharing!
+  </p>
+
+  <!-- INFO BAR -->
+  <div class="info-bar">
+    👤 1 person = Base fare &nbsp;&nbsp; | &nbsp;&nbsp;
+    👥 2 sharing = ~35% cheaper &nbsp;&nbsp; | &nbsp;&nbsp;
+    👥 3 sharing = ~50% cheaper
+  </div>
+
+  <!-- DRIVER LIST -->
+  <div class="section">
+    <h2>🚖 Driver List</h2>
+
+    <div class="driver-card">
+      <h3>Suresh Kumar</h3>
+      <p><b>Auto No:</b> TN 45 AB 1234</p>
+      <p><b>Phone:</b> +91 98765 43210</p>
+    </div>
+
+    <div class="driver-card">
+      <h3>Ramesh Singh</h3>
+      <p><b>Auto No:</b> TN 45 XY 5678</p>
+      <p><b>Phone:</b> +91 98765 43211</p>
+    </div>
+
+    <div class="driver-card">
+      <h3>Murugan Raj</h3>
+      <p><b>Auto No:</b> TN 45 CD 9012</p>
+      <p><b>Phone:</b> +91 98765 43212</p>
+    </div>
+
+  </div>
+
+  <!-- FARE CHART -->
+  <div class="section">
+    <h2>💰 Fare Chart (Per Person)</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Route</th>
+          <th>1 Person</th>
+          <th>2 Sharing</th>
+          <th>3 Sharing</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Campus → Railway Station</td>
+          <td>₹150</td>
+          <td>₹98</td>
+          <td>₹75</td>
+        </tr>
+        <tr>
+          <td>Campus → Airport</td>
+          <td>₹400</td>
+          <td>₹260</td>
+          <td>₹200</td>
+        </tr>
+        <tr>
+          <td>Campus → Bus Stand</td>
+          <td>₹80</td>
+          <td>₹52</td>
+          <td>₹40</td>
+        </tr>
+        <tr>
+          <td>Campus → Hospital</td>
+          <td>₹120</td>
+          <td>₹78</td>
+          <td>₹60</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+</div>
+
+</body>
+</html>

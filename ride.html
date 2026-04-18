@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SaathRide - Auto Drivers</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"><a href="index.html">🚗 SaathRide</a></div>
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="ride.html">Rides</a>
+    <a href="quick.html">Quick Match</a>
+    <a href="vd.html">Auto Drivers</a>
+    <a href="bus.html">Bus Routes</a>
+  </nav>
+  <div class="user">👤 Yagyanka <span class="verified">Verified</span></div>
+</header>
+<main class="container">
+
+  <div class="top-bar">
+    <div>
+      <h2>Available Rides</h2>
+      <p class="subtitle">Find a ride or share yours.</p>
+    </div>
+
+    <button class="post-btn" onclick="openPost()">+ Post a Ride</button>
+  </div>
+
+
+  <div class="filters">
+
+    <input id="fromSearch" type="text" placeholder="From (e.g. Main Gate)">
+
+    <input id="toSearch" type="text" placeholder="To (e.g. Railway Station)">
+
+    <button onclick="filterRides()">Filter</button>
+
+  </div>
+
+
+  <div id="rideList"></div>
+
+</main>
+
+
+
+<div id="postModal" class="modal">
+
+  <div class="modal-content">
+
+    <h3>Post a Ride</h3>
+
+    <input id="name" placeholder="Your Name">
+
+    <input id="from" placeholder="From">
+
+    <input id="to" placeholder="To">
+
+    <input id="time" placeholder="Time">
+
+    <input id="seats" placeholder="Seats">
+
+    <button onclick="postRide()">Post Ride</button>
+
+    <button class="close" onclick="closePost()">Cancel</button>
+
+  </div>
+
+</div>
+
+
+<script src="ride.js"></script>

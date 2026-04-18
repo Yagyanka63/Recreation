@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SaathRide Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<header class="navbar">
+
+<div class="logo"><a href="index.html">🚗 SaathRide</a></div>
+
+<nav>
+<a href="dashboard.html">Dashboard</a>
+<a href="find.html">Find Ride</a>
+<a href="post.html">Post Ride</a>
+<a href="quick.html">Quick Match</a>
+</nav>
+
+<div class="user">
+👤 <span id="username">User</span>
+<span class="verified">Verified</span>
+<button id="logoutBtn" class="logout-btn">Logout</button>
+</div>
+</header>
+<section class="hangouts">
+
+<h2>Hangout Spots</h2>
+<p class="sub">Discover popular places students love to hang out.</p>
+
+<div class="filters">
+<button class="active" onclick="filterHangouts('cafe')">☕ Cafes</button>
+<button onclick="filterHangouts('food')">🍔 Food Courts</button>
+<button onclick="filterHangouts('park')">🌳 Parks</button>
+<button onclick="filterHangouts('gaming')">🎮 Gaming Zones</button>
+</div>
+
+<div id="hangoutContainer" class="places-container"></div>
+
+</section>
+
+<script src="hangout.js"></script>
+<script type="module" src="session.js"></script>
