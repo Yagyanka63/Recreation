@@ -6,114 +6,132 @@
   <link rel="stylesheet" href="dashboard.css">
   <link rel="stylesheet" href="bus.css">
 </head>
+
 <body>
 
 <header class="navbar">
 
-<div class="logo"><a href="index.html">🚗 SaathRide</a></div>
+  <div class="logo">
+    <a href="index.html">SaathRide</a>
+  </div>
 
-<nav>
-<a href="dashboard.html">Dashboard</a>
-<a href="find.html">Find Ride</a>
-<a href="post.html">Post Ride</a>
-<a href="quick.html">Quick Match</a>
-</nav>
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="find.html">Find Ride</a>
+    <a href="post.html">Post Ride</a>
+    <a href="quick.html">Quick Match</a>
+  </nav>
 
-<div class="user">
-👤 <span id="username">User</span>
-<span class="verified">Verified</span>
-<button id="logoutBtn" class="logout-btn">Logout</button>
-</div>
+  <div class="user">
+    👤 <span id="username">User</span>
+    <span class="verified">Verified</span>
+    <button id="logoutBtn">Logout</button>
+  </div>
+
 </header>
-<!-- CONTENT -->
+
+
 <div class="container">
-    <h1>Campus Bus Routes</h1>
-    <p class="subtitle">Official college buses — free for all students.</p>
 
-    <div class="notice">
-        ✔ All campus bus routes are <b>completely free</b> for college students. Just show your ID card.
+  <h1>Campus Bus Routes</h1>
+  <p class="subtitle">College buses available for students</p>
+
+  <div class="notice">
+    ✔ All buses are free for students (ID card required).
+  </div>
+
+
+  <!-- Route 1 -->
+  <div class="card">
+
+    <div class="card-header">
+      <div>
+        <span class="route-tag">Route 1</span>
+        <h2>Main Campus Loop</h2>
+      </div>
+
+      <div class="info">
+        <span>06:00 AM - 10:30 PM</span>
+        <span>Every 15 min</span>
+        <span class="free">Free</span>
+      </div>
     </div>
 
-    <!-- Route 1 -->
-    <div class="card">
-        <div class="card-header">
-            <div>
-                <span class="route-tag">Route 1</span>
-                <h2>Main Campus Loop</h2>
-            </div>
-            <div class="info">
-                <span>⏰ 06:00 AM - 10:30 PM</span>
-                <span>⏱ Every 15 mins</span>
-                <span class="free">FREE</span>
-            </div>
-        </div>
-
-        <div class="stops">
-            <h4>STOPS</h4>
-            <ul>
-                <li>Admistration building<span class="start">Start</span></li>
-                <li>Main Gate</li>
-                <li>Maqsuda</li>
-                <li>Geeta Chowk</li>
-                <li>Modern Town</li>
-                <li>Ramamandi</li>
-                <li>Main Gate <span class="end">End</span></li>
-            </ul>
-        </div>
+    <div class="stops">
+      <h4>Stops</h4>
+      <ul>
+        <li>Administration Building <span class="start">Start</span></li>
+        <li>Main Gate</li>
+        <li>Maqsuda</li>
+        <li>Geeta Chowk</li>
+        <li>Modern Town</li>
+        <li>Ramamandi</li>
+        <li>Main Gate <span class="end">End</span></li>
+      </ul>
     </div>
 
-    <!-- Route 2 -->
-    <div class="card">
-        <div class="card-header">
-            <div>
-                <span class="route-tag">Route 2</span>
-                <h2>Hostel to Academic Block</h2>
-            </div>
-            <div class="info">
-                <span>⏰ 07:00 AM - 09:00 PM</span>
-                <span>⏱ Every 20 mins</span>
-                <span class="free">FREE</span>
-            </div>
-        </div>
+  </div>
 
-        <div class="stops">
-            <h4>STOPS</h4>
-            <ul>
-                <li>Main Gate<span class="start">Start</span></li>
-                <li>Bidhipur</li>
-                <li>Reliance Mall</li>
-                <li>Sacred Heart Hospital</li>
-                <li>MBD Mall</li>
-                <li>Campus</li>
-                <li>Lab Complex <span class="end">End</span></li>
-            </ul>
-        </div>
+
+  <!-- Route 2 -->
+  <div class="card">
+
+    <div class="card-header">
+      <div>
+        <span class="route-tag">Route 2</span>
+        <h2>Hostel to Academic Area</h2>
+      </div>
+
+      <div class="info">
+        <span>07:00 AM - 09:00 PM</span>
+        <span>Every 20 min</span>
+        <span class="free">Free</span>
+      </div>
     </div>
 
-    <!-- Route 3 -->
-    <div class="card">
-        <div class="card-header">
-            <div>
-                <span class="route-tag">Route 3</span>
-                <h2>Campus to nearby Areas</h2>
-            </div>
-            <div class="info">
-                <span>⏰ 07:30 AM - 08:30 PM</span>
-                <span>⏱ Every 30 mins</span>
-                <span class="free">FREE</span>
-            </div>
-        </div>
-
-        <div class="stops">
-            <h4>STOPS</h4>
-            <ul>
-                <li>Main Gate <span class="start">Start</span></li>
-                <li>Bidhipur</li>
-                <li>Maqsuda<span class="end">End</span></li>
-                <li>Main Gate</li>
-            </ul>
-        </div>
+    <div class="stops">
+      <h4>Stops</h4>
+      <ul>
+        <li>Main Gate <span class="start">Start</span></li>
+        <li>Bidhipur</li>
+        <li>Reliance Mall</li>
+        <li>Sacred Heart Hospital</li>
+        <li>MBD Mall</li>
+        <li>Campus</li>
+        <li>Lab Complex <span class="end">End</span></li>
+      </ul>
     </div>
+
+  </div>
+
+
+  <!-- Route 3 -->
+  <div class="card">
+
+    <div class="card-header">
+      <div>
+        <span class="route-tag">Route 3</span>
+        <h2>Nearby Areas</h2>
+      </div>
+
+      <div class="info">
+        <span>07:30 AM - 08:30 PM</span>
+        <span>Every 30 min</span>
+        <span class="free">Free</span>
+      </div>
+    </div>
+
+    <div class="stops">
+      <h4>Stops</h4>
+      <ul>
+        <li>Main Gate <span class="start">Start</span></li>
+        <li>Bidhipur</li>
+        <li>Maqsuda <span class="end">End</span></li>
+        <li>Main Gate</li>
+      </ul>
+    </div>
+
+  </div>
 
 </div>
 

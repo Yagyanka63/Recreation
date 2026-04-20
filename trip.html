@@ -1,115 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-<meta charset="UTF-8">
-<title>SaathRide - Post Ride</title>
-<link rel="stylesheet" href="dashboard.css">
+    <meta charset="UTF-8">
+    <title>SaathRide - Post Ride</title>
+    <link rel="stylesheet" href="dashboard.css">
 </head>
 
 <body>
 
 <header class="navbar">
+    <div class="logo">
+        <a href="index.html">🚗 SaathRide</a>
+    </div>
 
-  <div class="logo">
-    <a href="index.html">🚗 SaathRide</a>
-  </div>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="find.html">Find Ride</a>
+        <a href="post.html">Post Ride</a>
+        <a href="quick.html">Quick Match</a>
+    </nav>
 
-  <nav>
-    <a href="dashboard.html">Dashboard</a>
-    <a href="find.html">Find Ride</a>
-    <a href="post.html">Post Ride</a>
-    <a href="quick.html">Quick Match</a>
-  </nav>
-
-  <div class="user">
-    👤 <span id="username">User</span>
-    <span class="verified">Verified</span>
-    <button id="logoutBtn" class="logout-btn">Logout</button>
-  </div>
-
+    <div class="user">
+        👤 <span id="username">User</span>
+        <span class="verified">Verified</span>
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </div>
 </header>
-
 
 <section class="trips-section">
 
-  <div class="trips-header">
-    <div>
-      <h1>Student Trips</h1>
-      <p>Organize or join group trips with verified students.</p>
+    <div class="trips-header">
+        <div>
+            <h1>Student Trips</h1>
+            <p>Organize or join trips with verified students.</p>
+        </div>
+
+        <button class="plan-btn">🗺 Plan a Trip</button>
     </div>
 
-    <button class="plan-btn">🗺 Plan a Trip</button>
-  </div>
+    <div class="trip-container">
 
+        <div class="trip-form">
+            <h3>Create a Trip</h3>
 
-  <div class="trip-container">
+            <input id="tripTitle" placeholder="Trip Title">
+            <input id="tripDate" placeholder="Trip Date">
+            <input id="tripSpots" placeholder="Total Spots">
+            <textarea id="tripDesc" placeholder="Trip Description"></textarea>
 
-    <!-- CREATE TRIP FORM -->
-    <div class="trip-form">
-      <h3>Create a Trip</h3>
+            <button onclick="createTrip()">Create Trip</button>
+        </div>
 
-      <input id="tripTitle" placeholder="Trip Title">
-      <input id="tripDate" placeholder="Trip Date">
-      <input id="tripSpots" placeholder="Total Spots">
-      <textarea id="tripDesc" placeholder="Trip Description"></textarea>
+        <div class="trip-card">
+            <h2>Goa Weekend Getaway</h2>
 
-      <button onclick="createTrip()">Create Trip</button>
-    </div>
+            <p class="organizer">
+                <span class="avatar">R</span>
+                Organized by <b>Rahul</b> (NIT Trichy)
+            </p>
 
+            <p class="trip-desc">
+                Renting a traveler for a 3-day Goa trip. Looking for 4 more people.
+            </p>
 
-    <!-- CARD 1 -->
-    <div class="trip-card">
+            <div class="trip-info">
+                <div class="info-box">📅 Apr 26, 2026</div>
+                <div class="info-box">👥 4 spots left</div>
+            </div>
 
-      <h2>Goa Weekend Getaway</h2>
+            <div class="trip-footer">
+                <a href="#">View Details & Join →</a>
+            </div>
+        </div>
 
-      <p class="organizer">
-        <span class="avatar">R</span>
-        Organized by <b>Rahul</b> (NIT Trichy)
-      </p>
+        <div class="trip-card">
+            <h2>Ooty Trekking</h2>
 
-      <p class="trip-desc">
-        Renting a traveler for a 3-day trip to Goa. Need 4 more people to split costs.
-      </p>
+            <p class="organizer">
+                <span class="avatar">S</span>
+                Organized by <b>Sneha</b> (VIT)
+            </p>
 
-      <div class="trip-info">
-        <div class="info-box">📅 Apr 26, 2026</div>
-        <div class="info-box">👥 4 spots left</div>
-      </div>
+            <p class="trip-desc">
+                Early drive to Ooty with a short trek. Return by Sunday evening.
+            </p>
 
-      <div class="trip-footer">
-        <a href="#">View Details & Join →</a>
-      </div>
+            <div class="trip-info">
+                <div class="info-box">📅 Apr 30, 2026</div>
+                <div class="info-box">👥 2 spots left</div>
+            </div>
 
-    </div>
-
-
-    <!-- CARD 2 -->
-    <div class="trip-card">
-
-      <h2>Ooty Trekking</h2>
-
-      <p class="organizer">
-        <span class="avatar">S</span>
-        Organized by <b>Sneha</b> (VIT)
-      </p>
-
-      <p class="trip-desc">
-        Early morning drive to Ooty. Planning to trek and return by Sunday evening.
-      </p>
-
-      <div class="trip-info">
-        <div class="info-box">📅 Apr 30, 2026</div>
-        <div class="info-box">👥 2 spots left</div>
-      </div>
-
-      <div class="trip-footer">
-        <a href="#">View Details & Join →</a>
-      </div>
+            <div class="trip-footer">
+                <a href="#">View Details & Join →</a>
+            </div>
+        </div>
 
     </div>
-
-  </div>
 
 </section>
 

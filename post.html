@@ -1,50 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>SaathRide - Post Ride</title>
-<link rel="stylesheet" href="dashboard.css">
+    <meta charset="UTF-8">
+    <title>SaathRide - Post Ride</title>
+    <link rel="stylesheet" href="dashboard.css">
 </head>
 
 <body>
 
 <header class="navbar">
+    <div class="logo">
+        <a href="index.html">🚗 SaathRide</a>
+    </div>
 
-<div class="logo"><a href="index.html">🚗 SaathRide</a></div>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="find.html">Find Ride</a>
+        <a href="post.html">Post Ride</a>
+        <a href="quick.html">Quick Match</a>
+    </nav>
 
-<nav>
-<a href="dashboard.html">Dashboard</a>
-<a href="find.html">Find Ride</a>
-<a href="post.html">Post Ride</a>
-<a href="quick.html">Quick Match</a>
-</nav>
-
-<div class="user">
-👤 <span id="username">User</span>
-<span class="verified">Verified</span>
-<button id="logoutBtn" class="logout-btn">Logout</button>
-</div>
-
+    <div class="user">
+        👤 <span id="username">User</span>
+        <span class="verified">Verified</span>
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </div>
 </header>
-<h2>Post a Ride</h2>
-<p>Share your ride with others</p>
 
-<div class="post-form">
+<div class="container">
 
-<input id="name" placeholder="Driver Name">
-<input id="from" placeholder="From Location">
-<input id="to" placeholder="To Location">
-<input id="time" type="time">
-<input id="seats" type="number" placeholder="Seats Available">
+    <h2>Post a Ride</h2>
+    <p>Share your ride with others.</p>
 
-<button onclick="postRide()">Post Ride</button>
+    <div class="post-form">
+        <input id="name" placeholder="Driver Name">
+        <input id="from" placeholder="From Location">
+        <input id="to" placeholder="To Location">
+        <input id="time" type="time">
+        <input id="seats" type="number" placeholder="Seats Available">
 
-</div>
+        <button onclick="postRide()">Post Ride</button>
+    </div>
 
 </div>
 
 <script type="module" src="firebase.js"></script>
 <script type="module" src="ride.js"></script>
 <script type="module" src="session.js"></script>
+
 </body>
 </html>
